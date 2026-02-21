@@ -1,0 +1,5 @@
+{
+  "name": "Conversor de Custos e Unidades",
+  "description": "Calculadora para conversão de custos de pacotes para unidades e peso (Kg) para metros.",
+  "requestFramePermissions": []
+}
